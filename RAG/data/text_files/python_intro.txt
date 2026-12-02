@@ -1,0 +1,11 @@
+ Python is a high-level, interpreted, general-purpose programming language known for its simple syntax, readability, and versatility. It is widely used in Artificial Intelligence, Machine Learning, Data Science, Backend Development, Automation, and Generative AI. Python allows developers to build applications with fewer lines of code and provides a rich collection of libraries and frameworks.
+
+Key features of Python:
+- Easy to learn: Simple and readable syntax.
+- Interpreted language: Executes code through the Python interpreter.
+- Dynamically typed: No need to declare variable types explicitly.
+- Object-oriented: Supports classes, objects, inheritance, and polymorphism.
+- Cross-platform: Runs on Windows, macOS, and Linux.
+- Extensive libraries: Provides libraries like NumPy, Pandas, Scikit-learn, TensorFlow, and PyTorch.
+- Open-source: Free to use and supported by a large developer community.
+- Versatile: Used in AI/ML, web development, automation, scripting, and API development.

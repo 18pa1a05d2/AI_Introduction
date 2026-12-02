@@ -1,0 +1,5 @@
+-> curl -LsSf https://astral.sh/uv/install.sh | sh
+-> uv init
+-> uv venv
+-> uv add -r requirements.txt
+-> uv add ipykernel
