@@ -1,0 +1,12 @@
+[project]
+name = "langsmith-updated"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langsmith>=0.16.9",
+    "openai>=3.65.0",
+    "python-dotenv>=1.2.4",
+]

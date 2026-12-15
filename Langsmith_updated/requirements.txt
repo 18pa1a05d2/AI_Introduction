@@ -1,0 +1,4 @@
+langsmith
+openai
+ipykernel
+python-dotenv
