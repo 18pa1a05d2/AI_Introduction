@@ -2,3 +2,9 @@ langsmith
 openai
 ipykernel
 python-dotenv
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+langchain-google-genai
+beautifulsoup4
