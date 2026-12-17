@@ -1,0 +1,17 @@
+[project]
+name = "llmgateway"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-litellm>=0.12.0",
+    "langchain-openai>=1.8.10",
+    "litellm>=1.113.5",
+    "python-dotenv>=1.2.4",
+]
